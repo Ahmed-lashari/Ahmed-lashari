@@ -8,6 +8,9 @@
 
 ---
 
+[Portfolio](https://ahmed-lashari.github.io/)
+
+---
 <h4> Socials </h4>
 <p align="left">
   <a href="https://www.linkedin.com/in/muhammad-ahmed-lashari-826761289/">
