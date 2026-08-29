@@ -33,7 +33,7 @@
 ├── B.Sc Artificial Intelligence · FAST-NUCES | Graduation: 2027
 │   Started formal AI education alongside software engineering experience.
 │
-04/2025
+05/2025
 │
 ├── Flutter Specialist & AI Co-Lead · SONNY
 │   Remote · 6 months
