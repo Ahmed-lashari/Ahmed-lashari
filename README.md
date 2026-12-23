@@ -36,11 +36,12 @@
 05/2025
 │
 ├── Flutter Specialist & AI Co-Lead · SONNY
-│   Remote · 6 months
+│   Remote · 3 months
 │   Led the Flutter team and mentored 3 interns while contributing to
 │   product development, APIs, Firebase, and AI-powered application features.
 │
-├── AI Engineering · SONNY
+├── AI Engineering Intern · SONNY
+│   Remote · 3 months
 │   Contributed to the AI team during the same period, working with
 │   data preparation, Python, AI APIs, and production-oriented AI features.
 │
@@ -59,6 +60,7 @@
 │       RAG, embeddings, retrieval, persistent conversations, and AI assistants.
 │
 └── AI Engineering Intern · CrovenAI
+    On-site · 2 months
     Worked on LLM-powered agents, tool integration, RAG pipelines,
     embeddings, semantic retrieval, and PostgreSQL/pgvector.
 ```
